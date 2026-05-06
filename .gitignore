@@ -3,3 +3,6 @@
 _old/
 www/gui/build/
 
+.claude/*local*
+.claude/*.lock
+.claude/worktrees
